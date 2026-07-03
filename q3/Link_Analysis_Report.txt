@@ -1,0 +1,7 @@
+--- File System and Link Analysis ---
+
+1. Inode Numbers & Comparison:
+Executed 'ls -li' to inspect inode numbers. The original file and the hard link share the exact same inode number because they point to the same data on the disk. The symbolic link has a totally unique inode because it is just a shortcut pointing to the filename 'original.txt'.
+
+2. Effect of Deleting Original File:
+When 'original.txt' was deleted, the hard link remained perfectly intact and still accessible because the data block retains a link count. However, the symbolic link broke completely (became a dangling link) because its target text path no longer exists.

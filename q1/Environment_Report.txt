@@ -1,0 +1,16 @@
+--- Linux Environment Verification Report ---
+
+1. Username and Groups:
+Executed 'whoami' to find the current logged-in user and 'groups' to see the security groups this user belongs to.
+
+2. Current Shell:
+Executed 'echo $SHELL' which shows the absolute path of the current command-line shell (usually /bin/zsh or /bin/bash).
+
+3. Current Working Directory:
+Executed 'pwd' (print working directory) to pinpoint exactly where we are in the file system hierarchy.
+
+4. Workspace Files:
+Executed 'ls -la' to display all files, including hidden ones, along with their permissions and ownership details.
+
+5. Network Connectivity:
+Executed 'ping -c 3 google.com' to send packets to a public server. Received successful replies, proving network connectivity is functional.

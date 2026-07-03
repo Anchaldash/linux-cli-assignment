@@ -1,0 +1,13 @@
+--- Secure Project Workspace Setup ---
+
+1. Umask Value:
+Executed 'umask' to see the default permission mask for new files/folders. 
+
+2. Directory Structure & Permissions Before/After:
+Created a directory named 'secure_project'. Initially, 'ls -ld' showed standard permissions allowing others to view it. After running 'chmod 700 secure_project', permissions were restricted drastically.
+
+3. Ownership Details:
+The folder belongs to the current user and their primary group, ensuring administrative control.
+
+4. Data Protection Explanation:
+By setting permissions to 700 (drwx------), only the owner can read, write, or enter this directory. All other users on the system are completely blocked, securing the project data.
